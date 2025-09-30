@@ -8,7 +8,7 @@ const bcrypt = require("bcryptjs");
 const generateJWT = require("../utils/generateJWT");
 
 const register = asyncWrapper(async (req, res, next) => {
-  // console.log(req.body);
+  console.log("Body from front ",req.body);
   const { name, email, password, age, gender } = req.body;
 
   if (!name || !email || !password) {
